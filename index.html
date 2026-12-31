@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cerquita Domicilios · Tu antojo, en camino</title>
+<meta name="claude:search" content="Página de presentación de Cerquita Domicilios, una app de pedidos a domicilio. Muestra sus pantallas para clientes, comercios, repartidores y administración, además de las categorías y el seguimiento del pedido.">
+<link rel="icon" href="icon.png">
+<meta name="description" content="Cerquita Domicilios: pide a restaurantes, supermercados, farmacias y tiendas de tu barrio.">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,700;0,900;1,900&display=swap" rel="stylesheet">
+<style>
+:root{--n:#0B2A3D;--g:#1DB954;--o:#F26B21;--bg:#fff;--tx:#0B2A3D;--mu:#4B6575;--soft:#EEF5F2;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#071B28;--tx:#EAF3F7;--mu:#9FB3BF;--soft:#0F2A3B;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#071B28;--tx:#EAF3F7;--mu:#9FB3BF;--soft:#0F2A3B;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font:17px/1.6 Nunito,system-ui,sans-serif}
+.w{max-width:1080px;margin:auto;padding:0 20px}
+h1,h2,.lg{font-weight:900;font-style:italic;line-height:1.08}
+h1{font-size:clamp(2.6rem,8vw,4.8rem)}h2{font-size:clamp(1.8rem,4.5vw,2.8rem);margin-bottom:12px}
+.top{background:var(--n);color:#fff}
+nav{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding-top:18px}
+nav img{width:44px;border-radius:12px}.lg{font-size:1.6rem;margin-right:auto}.lg b,h1 span{color:var(--g)}
+a{color:inherit}nav a:not(.b){text-decoration:none;font-weight:700}
+.b{display:inline-block;background:var(--g);color:#05230F;border-radius:12px;padding:12px 22px;font-weight:900;text-decoration:none}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:center;padding-top:48px;padding-bottom:64px}
+.hero p{font-size:1.2rem;color:#D5E6EE;margin:18px 0 26px;max-width:32em}
+.hero>img{width:100%;max-width:340px;margin:auto;border-radius:25%}
+section{padding:64px 0}.mu{color:var(--mu);max-width:40em}
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:24px}
+.cats div{background:var(--soft);border-radius:14px;padding:14px;font-weight:700;line-height:1.3}.cats i{display:block;font-size:1.8rem;font-style:normal}
+.cats small{color:var(--o);display:block}
+details{margin-top:14px}summary{cursor:pointer;font-weight:900}
+.soft{background:var(--soft)}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);margin-top:30px;text-align:center;font-weight:700;counter-reset:s}
+.steps div{counter-increment:s;border-top:4px solid var(--g);padding:14px 4px}
+.steps div:before{content:counter(s);display:block;color:var(--o);font-size:2rem;font-weight:900}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0}
+.tabs button{font:700 1rem Nunito,sans-serif;border:2px solid var(--g);background:none;color:var(--tx);border-radius:30px;padding:8px 18px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--g);color:#05230F}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:28px 20px}
+figure{max-width:280px;width:100%;margin:auto}figcaption{text-align:center;font-weight:900;margin-top:10px}
+.ph{height:520px;border:8px solid #16232D;border-radius:36px;background:#fff;color:#0B2A3D;font-size:12.5px;line-height:1.35;display:flex;flex-direction:column;overflow:hidden}
+.sc{flex:1;padding:18px 12px;overflow:hidden}.dk{background:var(--n);color:#fff;text-align:center;padding-top:60px}
+.h{font-size:19px;font-weight:900;margin-bottom:8px}
+.c{background:#F1F4F6;border-radius:12px;padding:9px 11px;margin-bottom:8px;display:flex;justify-content:space-between;gap:8px;align-items:center}
+.c small{display:block;color:#566A76}.c em{font-style:normal;font-weight:900;color:#147A39;white-space:nowrap}
+.bt{background:var(--g);color:#fff;border-radius:10px;padding:10px;text-align:center;font-weight:900;margin-top:8px}
+.in{background:#F1F3F4;color:#666;border-radius:10px;padding:10px;margin-bottom:8px;text-align:left}
+.gr{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;text-align:center;font-size:9px;margin-bottom:10px}.gr i{display:block;font-size:24px;font-style:normal}
+.map{height:150px;border-radius:12px;margin-bottom:8px;background:repeating-linear-gradient(0deg,#fff 0 4px,transparent 4px 38px),repeating-linear-gradient(90deg,#fff 0 4px,transparent 4px 52px),#D9E8DF;display:flex;align-items:center;justify-content:space-around;font-size:26px}
+.bar{display:flex;border-top:1px solid #E5E9EC;padding:8px 0;font-size:9.5px;text-align:center;color:#5F717C}.bar span{flex:1}.bar .on{color:#147A39;font-weight:900}
+footer{background:var(--n);color:#fff;padding:40px 0}footer a{margin-right:18px;display:inline-block}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.hero>img{max-width:220px}.steps{grid-template-columns:1fr}}
+</style></head><body>
+<header class="top">
+<nav class="w"><img src="icon.png" alt="Ícono de Cerquita"><span class="lg">Cer<b>quita</b></span><a href="#categorias">Categorías</a><a href="#pedido">Tu pedido</a><a href="#pantallas">Pantallas</a></nav>
+<div class="w hero"><div><h1>Tu antojo,<br><span>en camino</span></h1>
+<p>Domicilios de restaurantes, supermercados, farmacias y tiendas de tu barrio. Pide, paga y sigue a tu repartidor en el mapa.</p>
+<a class="b" href="#pantallas">Ver la app por dentro</a></div>
+<img src="icon.png" alt="Marcador verde de Cerquita"></div>
+</header>
+<main>
+<section id="categorias" class="w"><h2>Lo que necesitas, cerca</h2><p class="mu">Comercios de tu zona organizados por categoría.</p>
+<div class="cats" id="c1"></div><details><summary>Ver más categorías</summary><div class="cats" id="c2"></div></details></section>
+<section id="pedido" class="soft"><div class="w"><h2>Sigue tu pedido paso a paso</h2><p class="mu">Recibes un aviso cada vez que cambia el estado. Pagas en efectivo o en línea, y al final calificas el comercio.</p>
+<div class="steps"><div>Recibido</div><div>Preparando</div><div>Listo</div><div>En camino</div><div>Entregado</div></div></div></section>
+<section id="pantallas" class="w"><h2>Una app, cada quien con su vista</h2><p class="mu">Elige un perfil para recorrer sus pantallas. Los nombres y valores que aparecen son de ejemplo.</p>
+<div class="tabs" id="tabs"></div><div class="shots" id="shots"></div></section>
+<section class="soft"><div class="w"><h2>¿Tienes un negocio o quieres repartir?</h2><p class="mu">Crea tu cuenta como comercio para publicar productos y recibir pedidos, o como repartidor: subes tus documentos, te aprueban y empiezas a recibir ofertas. Debes ser mayor de 18 años.</p></div></section>
+</main>
+<footer><div class="w"><p class="lg">Cerquita Domicilios</p><p>Rápido, seguro y cerca de ti.</p>
+<p><a href="https://proasechdc-art.github.io/cerquita-web/terminos.html" target="_blank" rel="noopener">Términos y condiciones</a><a href="https://proasechdc-art.github.io/cerquita-web/privacidad.html" target="_blank" rel="noopener">Política de privacidad</a><a href="https://proasechdc-art.github.io/cerquita-web/eliminar-cuenta.html" target="_blank" rel="noopener">Eliminar mi cuenta</a></p></div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const cats=s=>s.split(',').map(x=>{const[i,t,p]=x.split(' ').length>1?[x.split(' ')[0],x.slice(x.indexOf(' ')+1).replace('*',''),x.endsWith('*')]:[];return`<div><i>${i}</i>${t}${p?'<small>Pronto</small>':''}</div>`}).join('');
+$('c1').innerHTML=cats('🍴 Restaurantes,🛒 Supermercados,💊 Farmacias,🏪 Tiendas,🐾 Mascotas,📦 Envíos*,🚗 Transporte*');
+$('c2').innerHTML=cats('👕 Ropa y moda,👟 Calzado,💄 Belleza y cosméticos,✂️ Peluquerías y barberías*,💐 Florerías,🎁 Regalos y detalles,📱 Tecnología y celulares,🔨 Ferreterías,🛋️ Hogar y decoración,🧸 Jugueterías,📚 Papelerías y librerías,🍞 Panaderías y reposterías,🍦 Heladerías,☕ Cafeterías,🥩 Carnicerías,🐟 Pescaderías,🌱 Viveros y plantas,🧴 Productos de limpieza,🍼 Productos para bebés,🔧 Accesorios para vehículos,🏋️ Deportes y ejercicio,🎮 Videojuegos,🛠️ Servicios para el hogar*');
+const H=t=>`<div class="h">${t}</div>`,C=(a,b='',c='')=>`<div class="c"><span><b>${a}</b><small>${b}</small></span><em>${c}</em></div>`,B=t=>`<div class="bt">${t}</div>`,I=t=>`<div class="in">${t}</div>`,M=(t='🏪 🛵 🏠')=>`<div class="map">${t.split(' ').map(x=>`<span>${x}</span>`).join('')}</div>`;
+const logo='<div class="lg">🛵 Cer<b>quita</b></div><p>Tu antojo, en camino</p><br>';
+const perfil=r=>H('Perfil')+C('👤 Mi cuenta','correo@ejemplo.com',r)+C('Política de privacidad')+C('Términos y condiciones')+C('Cómo eliminar mi cuenta')+B('Cerrar sesión');
+const bars={c:['Inicio','Pedidos','Favoritos','Perfil'],m:['Inicio','Pedidos','Productos','Estadísticas','Perfil'],r:['Pedidos','Mapa','Ganancias','Perfil'],a:['Resumen','Liquidar','Historial','Auditoría','Reclamos','Ajustes']};
+const V={
+'Acceso':[['Iniciar sesión',logo+I('Correo')+I('Contraseña')+B('Entrar')+'<p><br>¿Olvidaste tu contraseña?<br><br>Crear cuenta nueva</p>'],['Crear cuenta',logo+I('Nombre')+'<p>cliente · comercio · repartidor</p><br>'+I('Correo')+I('Contraseña')+'<p>☑ Soy mayor de 18 y acepto los términos</p>'+B('Crear cuenta')],['Aceptar términos',logo+H('Antes de continuar')+'<p>Acepta los términos y la política de tratamiento de datos.</p><br><p>Ver términos · Ver política</p><br><p>☑ Soy mayor de 18 años</p>'+B('Aceptar y continuar')]],
+'Cliente':[['Inicio',logo.replace('<br>','').replace('<p>Tu antojo, en camino</p>','')+I('🔍 ¿Qué quieres pedir hoy?')+'<div class="gr">'+['🍴Comida','🛒Súper','💊Farmacia','📦Envíos','🏪Tiendas','🚗Viajes','🐾Mascotas','▦Más'].map(x=>{const a=Array.from(x),n=x.search(/[A-Z]/);return`<span><i>${x.slice(0,n)}</i>${x.slice(n)}</span>`}).join('')+'</div>'+H('Comercios cerca de ti')+C('La Esquina','★ 4.8 · ~25 min','Abierto')+C('Droguería Central','Nuevo','Abierto'),0],['Comercio y carrito',H('La Esquina')+C('Hamburguesa','Clásica','$18.000 ＋')+C('Limonada','Natural','$6.000 ＋')+H('Tu pedido')+C('Subtotal','','$24.000')+C('Domicilio','','$5.000')+C('Total a pagar','','$29.000')+I('Método de pago: Efectivo')+B('Hacer pedido'),0],['Mis pedidos',H('Mis pedidos')+C('#A1B2 · La Esquina','1x Hamburguesa, 1x Limonada','En camino')+M()+C('Tu repartidor','Ubicación en vivo','🛵')+C('#9F3C · La Esquina','Entregado','★★★★★'),1],['Favoritos',H('Tus favoritos')+C('❤️ La Esquina','Restaurantes','Abierto')+C('❤️ Droguería Central','Farmacias','Abierto'),2],['Perfil',perfil('Cliente'),3]],
+'Comercio':[['Inicio',H('La Esquina')+C('Abierto','Toca para abrir o cerrar','🟢')+C('Pedidos hoy','','8')+C('Ventas hoy','','$214.000')+C('#A1B2','1x Hamburguesa','Pendiente'),0],['Pedidos',H('Pedidos')+C('#A1B2','1x Hamburguesa, 1x Limonada','Pendiente')+B('Aceptar pedido y empezar a preparar')+'<br>'+C('#C4D5','2x Limonada','Preparando')+B('Marcar como listo para recoger'),1],['Productos',H('Productos')+C('🍔 Hamburguesa','Editar o borrar','$18.000')+C('🍋 Limonada','Editar o borrar','$6.000')+I('Nombre del producto')+I('Precio (ej. 12000)')+I('📷 Agregar foto')+B('＋ Guardar producto'),2],['Estadísticas',H('Estadísticas')+C('Pedidos entregados','','142')+C('Ventas totales','','$3.480.000')+C('Calificación','','★ 4.8'),3],['Perfil',perfil('Comercio'),4]],
+'Repartidor':[['Documentos',H('Solicitud de repartidor')+C('🤳 Selfie','','Tomar selfie')+C('🪪 Documentos','Tomar foto o elegir de galería','Subir')+I('Vence (DD/MM/AAAA)')+B('Enviar solicitud')],['Pedidos',H('Ofertas de pedidos')+C('La Esquina → Entrega','A 1,2 km','Nueva')+B('Aceptar')+'<br>'+C('#A1B2','En camino')+C('📷 Ver foto del lugar')+B('Marcar como entregado'),0],['Mapa',H('Mapa')+M()+B('Ir al comercio (Google Maps)')+B('Ir al cliente (Google Maps)'),1],['Ganancias',H('Ganancias')+C('Pedidos hoy','','6')+C('Ganado hoy','','$30.000')+C('Liquidaciones','Historial de pagos'),2],['Perfil',perfil('Repartidor'),3]],
+'Administración':[['Resumen',H('Resumen')+C('Pedidos','','142')+C('Recaudo','','$3.480.000'),0],['Liquidar',H('Liquidar')+C('Comercio','Cerquita paga','$180.000')+C('Repartidor','Debe entregar efectivo','$42.000')+B('Crear liquidación'),1],['Historial',H('Liquidaciones')+C('La Esquina','Aprobada','$180.000')+B('Ya pagué: confirmar pago'),2],['Auditoría',H('Auditoría')+C('Pago aprobado (Wompi)','Hace 5 min')+C('Tarifas cambiadas','Hace 2 h'),3],['Reclamos',H('Reclamos')+C('Pedido equivocado','#9F3C','Abierto')+I('Valor a reembolsar')+I('Nota (opcional)')+B('Guardar decisión'),4],['Ajustes',H('Tarifas')+I('Valor del domicilio (pesos)')+B('Guardar tarifas')+'<br>'+H('Cancelación')+B('Guardar reglas')+B('Cerrar sesión'),5]],
+'Tienda web':[['Menú en línea',H('Menú')+C('🍔 Hamburguesa','Clásica','$18.000')+C('🍋 Limonada','Natural','$6.000')],['Tienda',H('La Esquina')+M('🍔 🍟 🥤')+C('Combo del día','Toca para ver las fotos','$22.000')],['Cargar productos',H('Cargar productos')+I('Nombre')+I('Precio')+I('Foto')+B('Guardar')],['Panel del comercio',H('Panel del comercio')+C('Mi tienda','Fotos y portada')+C('Pedidos','Recibo por pedido')+C('Productos','Crear y editar')]]};
+const K={Cliente:'c',Comercio:'m',Repartidor:'r',Administración:'a'};
+function show(k){$('shots').innerHTML=V[k].map(([t,h,n])=>`<figure><div class="ph" role="img" aria-label="Pantalla ${t}, ${k}"><div class="sc${k=='Acceso'?' dk':''}">${h}</div>${n!=null?`<div class="bar">${bars[K[k]].map((x,i)=>`<span class="${i==n?'on':''}">●<br>${x}</span>`).join('')}</div>`:''}</div><figcaption>${t}</figcaption></figure>`).join('');
+[...$('tabs').children].forEach(b=>b.setAttribute('aria-pressed',b.textContent==k))}
+Object.keys(V).forEach(k=>{const b=document.createElement('button');b.textContent=k;b.onclick=()=>show(k);$('tabs').append(b)});
+show('Cliente');
+</script></body></html>
