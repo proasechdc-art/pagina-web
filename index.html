@@ -6,6 +6,7 @@
 <link rel="icon" href="logo.jpg">
 <link rel="apple-touch-icon" href="logo.jpg">
 <meta name="description" content="Cerquita Domicilios: pide a restaurantes, supermercados, farmacias y tiendas de tu barrio.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
 <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,700;0,900;1,900&display=swap" rel="stylesheet">
 <style>
 :root{--n:#0B4D1F;--y:#FFD60A;--g:#1DB954;--o:#F26B21;--bg:#fff;--tx:#0B2A3D;--mu:#4B6575;--soft:#EEF5F2;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -62,9 +63,10 @@ h1{font-size:clamp(2.2rem,6vw,3.8rem)}.b{background:var(--y);color:#10300F}
 .b{margin:4px}.b.alt{background:none;color:inherit;border:2px solid currentColor}
 .wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));background:#25D366;color:#062B12;border-radius:40px;padding:12px 20px;font-weight:900;text-decoration:none;box-shadow:0 4px 14px #0006;z-index:20}footer{padding-bottom:96px}
 .fn{display:grid;gap:10px;max-width:420px}.fn input{font:inherit;padding:12px;border-radius:10px;border:1px solid #9BB;width:100%}.fn button{border:0;cursor:pointer;font:900 1rem Nunito,sans-serif}.shots video,.shots img{width:100%;border-radius:14px}
+.redes a{display:inline-block;font-size:28px;margin:0 6px;text-decoration:none}.fn select{font:inherit;padding:12px;border-radius:10px;border:1px solid #9BB;width:100%}.fn [hidden]{display:none}
 </style></head><body>
 <header class="top">
-<nav class="w"><img src="logo.jpg" alt="Logo de Cerquita Domicilios"><span class="lg">Cer<b>quita</b></span><a href="#categorias">Categorías</a><a href="#cerca">Servicios</a><a href="#pedido">Tu pedido</a><a href="#pantallas">Pantallas</a><a href="#preguntas">Preguntas</a><a href="#contacto">Contacto</a></nav>
+<nav class="w"><img src="logo.jpg" alt="Logo de Cerquita Domicilios"><span class="lg">Cer<b>quita</b></span><a href="#categorias">Categorías</a><a href="#cerca">Servicios</a><a href="#pedido">Tu pedido</a><a href="#pantallas">Pantallas</a><a href="#preguntas">Preguntas</a><a href="#contacto">Contacto</a><span class="redes"><a href="https://wa.me/573217955639" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="ti ti-brand-whatsapp"></i></a></span></nav>
 <img class="banner" src="banner.jpg" alt="Repartidor de Cerquita Domicilios en moto junto a mercado y paquetes">
 <div class="w hero"><h1>Tu antojo, <span>en camino</span></h1>
 <p>Domicilios de restaurantes, supermercados, farmacias y tiendas en toda Colombia. Pide, paga y sigue a tu repartidor en el mapa.</p>
@@ -82,13 +84,14 @@ h1{font-size:clamp(2.2rem,6vw,3.8rem)}.b{background:var(--y);color:#10300F}
 <div class="tabs" id="tabs"></div><div class="shots" id="shots"></div></section>
 <section class="soft"><div class="w"><h2>¿Tienes un negocio o quieres repartir?</h2><p class="mu">Crea tu cuenta como comercio para publicar productos y recibir pedidos, o como repartidor: subes tus documentos, te aprueban y empiezas a recibir ofertas. Debes ser mayor de 18 años.</p><p style="margin-top:20px"><a class="b" href="https://wa.me/573217955639?text=Hola%2C%20quiero%20registrar%20mi%20negocio%20en%20Cerquita" target="_blank" rel="noopener">Registrar mi negocio</a> <a class="b alt" href="https://wa.me/573217955639?text=Hola%2C%20quiero%20ser%20repartidor%20de%20Cerquita" target="_blank" rel="noopener">Quiero ser repartidor</a></p></div></section>
 <section id="zonas" class="w" hidden><h2>Zonas de cobertura</h2><p class="mu" data-d="zonas"></p></section>
+<section id="videos" class="w" hidden><h2>Videos</h2><div class="shots" id="vids"></div></section>
 <section id="galeria" class="w" hidden><h2>Galería</h2><div class="shots" id="gal"></div></section>
-<section class="w"><h2>Registra tu negocio</h2><form id="fn" class="fn"><input name="n" placeholder="Tu nombre" aria-label="Tu nombre" required><input name="g" placeholder="Nombre del negocio" aria-label="Nombre del negocio" required><input name="b" placeholder="Municipio y barrio" aria-label="Municipio y barrio" required><button class="b">Enviar por WhatsApp</button></form></section>
+<section class="w"><h2>Registra tu negocio</h2><form id="fn" class="fn"><input name="n" placeholder="Tu nombre" aria-label="Tu nombre" required><input name="g" placeholder="Nombre del negocio" aria-label="Nombre del negocio" required><select name="d" aria-label="Departamento" required><option value="">Departamento</option></select><select name="m" aria-label="Municipio" required><option value="">Municipio</option></select><select name="b" aria-label="Barrio" required><option value="">Barrio</option></select><input name="o" placeholder="Escribe tu barrio" aria-label="Escribe tu barrio" hidden><small id="osm" class="mu" aria-live="polite">Barrios: © colaboradores de OpenStreetMap</small><button class="b">Enviar por WhatsApp</button></form></section>
 <section id="preguntas" class="w faq"><h2>Preguntas frecuentes</h2><details><summary>¿Cómo hago un pedido?</summary><p>Crea tu cuenta como cliente, elige un comercio, agrega productos al carrito y confirma el pedido.</p></details><details><summary>¿Cómo puedo pagar?</summary><p>En efectivo o en línea.</p></details><details><summary>¿Cómo sé dónde va mi pedido?</summary><p>La app te avisa cuando cambia el estado y puedes ver a tu repartidor en el mapa.</p></details><details><summary>¿Cómo registro mi negocio?</summary><p>Crea una cuenta como comercio, publica tus productos y empieza a recibir pedidos.</p></details><details><summary>¿Cómo puedo ser repartidor?</summary><p>Debes ser mayor de 18 años. Regístrate como repartidor, sube tu selfie y tus documentos y espera la aprobación.</p></details><details><summary>¿Cómo elimino mi cuenta?</summary><p>Sigue los pasos del enlace «Eliminar mi cuenta», al final de la página.</p></details></section>
 <section id="contacto" class="soft" style="text-align:center"><div class="w"><h2>Contáctanos</h2><p>Escríbenos o llámanos al <b>321 795 5639</b>.</p><p style="margin-top:20px"><a class="b" href="https://wa.me/573217955639" target="_blank" rel="noopener">Escribir por WhatsApp</a> <a class="b alt" href="tel:+573217955639">Llamar</a></p></div></section>
 </main>
 <div class="w" id="extra" style="text-align:center;padding:24px 20px"></div>
-<footer><div class="w"><img class="fl" src="logo-negro.jpg" alt="Cerquita Domicilios"><p>Rápido, seguro y cerca de ti.</p><p style="margin:14px 0"><a class="b" href="https://play.google.com/store/apps/details?id=com.proasech.cerquita" target="_blank" rel="noopener">Descargar en Google Play</a></p>
+<footer><div class="w"><p>Síguenos</p><p><span class="redes"><a href="https://wa.me/573217955639" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="ti ti-brand-whatsapp"></i></a></span></p><img class="fl" src="logo-negro.jpg" alt="Cerquita Domicilios"><p>Rápido, seguro y cerca de ti.</p><p style="margin:14px 0"><a class="b" href="https://play.google.com/store/apps/details?id=com.proasech.cerquita" target="_blank" rel="noopener">Descargar en Google Play</a></p>
 <p><a href="https://proasechdc-art.github.io/cerquita-web/terminos.html" target="_blank" rel="noopener">Términos y condiciones</a><a href="https://proasechdc-art.github.io/cerquita-web/privacidad.html" target="_blank" rel="noopener">Política de privacidad</a><a href="https://proasechdc-art.github.io/cerquita-web/eliminar-cuenta.html" target="_blank" rel="noopener">Eliminar mi cuenta</a></p></div></footer>
 <a class="wa" href="https://wa.me/573217955639?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20Cerquita" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">💬 WhatsApp</a>
 <script>
@@ -113,7 +116,7 @@ show('Cliente');
 </script><script>
 (async()=>{
 const SB='https://rlaxqsuxemawtiizvicq.supabase.co',KEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJsYXhxc3V4ZW1hd3RpaXp2aWNxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTA3NzI1MjIsImV4cCI6MjEwNjM0ODUyMn0.Ksk2OUtHzACWDOpl6FD26zmR-hnJfiPZCotQCGMpb0Y';let tel='573217955639';
-document.getElementById('fn').onsubmit=e=>{e.preventDefault();const f=e.target.elements;location.href='https://wa.me/'+tel+'?text='+encodeURIComponent(`Hola, soy ${f.n.value}. Quiero registrar mi negocio ${f.g.value}, en ${f.b.value}.`)};
+document.getElementById('fn').onsubmit=e=>{e.preventDefault();const f=e.target.elements;location.href='https://wa.me/'+tel+'?text='+encodeURIComponent(`Hola, soy ${f.n.value}. Quiero registrar mi negocio ${f.g.value}, en el barrio ${f.b.value=='*'?f.o.value:f.b.value}, ${f.m.value}, ${f.d.value}.`)};
 let D;try{const r=await fetch(SB+'/rest/v1/web_config?id=eq.1&select=data',{headers:{apikey:KEY,Authorization:'Bearer '+KEY}});D=(await r.json())[0].data}catch(e){return}
 const all=s=>document.querySelectorAll(s),mio=u=>typeof u=='string'&&u.startsWith(SB+'/storage/v1/object/public/web/'),https=u=>/^https:\/\//.test(u||'');
 if(mio(D.logo))all('nav img,.fl,link[rel$="icon"]').forEach(x=>x[x.tagName=='LINK'?'href':'src']=D.logo);
@@ -127,7 +130,21 @@ if(t.length==10){tel='57'+t;all('a[href*="wa.me"]').forEach(a=>a.href=a.href.rep
 if(D.zonas){document.querySelector('[data-d=zonas]').textContent=D.zonas;document.getElementById('zonas').hidden=false}
 const x=document.getElementById('extra');
 if(D.horario)x.append('Horario: '+D.horario+' ');
-[['instagram','Instagram'],['facebook','Facebook'],['tiktok','TikTok']].forEach(([k,n])=>{if(https(D[k])){const a=document.createElement('a');a.href=D[k];a.textContent=n;a.target='_blank';a.rel='noopener';a.style.margin='0 10px';x.append(a)}});
-(D.galeria||[]).filter(m=>mio(m.url)).forEach(m=>{const f=document.createElement('figure'),v=document.createElement(m.video?'video':'img'),c=document.createElement('figcaption');v.src=m.url;if(m.video){v.controls=true;v.playsInline=true;v.preload='metadata'}else{v.alt=m.texto||'Foto de Cerquita';v.loading='lazy'}c.textContent=m.texto||'';f.append(v,c);document.getElementById('gal').append(f);document.getElementById('galeria').hidden=false});
+[['instagram','Instagram'],['facebook','Facebook'],['tiktok','TikTok'],['youtube','YouTube']].forEach(([k,n])=>{if(https(D[k]))all('.redes').forEach(c=>{const a=document.createElement('a');a.href=D[k];a.target='_blank';a.rel='noopener';a.setAttribute('aria-label',n);a.innerHTML='<i class="ti ti-brand-'+k+'"></i>';c.append(a)})});
+(D.galeria||[]).filter(m=>mio(m.url)).forEach(m=>{const f=document.createElement('figure'),v=document.createElement(m.video?'video':'img'),c=document.createElement('figcaption');v.src=m.url;if(m.video){v.controls=true;v.playsInline=true;v.preload='metadata'}else{v.alt=m.texto||'Foto de Cerquita';v.loading='lazy'}c.textContent=m.texto||'';f.append(v,c);document.getElementById(m.video?'vids':'gal').append(f);document.getElementById(m.video?'videos':'galeria').hidden=false});
+})();
+</script><script src="colombia.js"></script>
+<script>
+(()=>{const f=document.getElementById('fn').elements,C=window.COLOMBIA||{};let n=0;
+const fill=(s,t,v)=>{s.replaceChildren(new Option(t,''),...v.map(x=>new Option(x,x)))};
+const otro=()=>{f.b.add(new Option('Otro barrio (escribirlo)','*'))};
+const ver=()=>{f.o.hidden=f.o.required=f.b.value!='*';if(f.o.hidden)f.o.value=''};
+fill(f.d,'Departamento',Object.keys(C).sort((a,b)=>a.localeCompare(b,'es')));
+f.d.onchange=()=>{n++;fill(f.m,'Municipio',C[f.d.value]||[]);fill(f.b,'Barrio',[]);ver()};
+f.b.onchange=ver;
+f.m.onchange=async()=>{const id=++n;fill(f.b,'Cargando barrios…',[]);ver();let v=[];
+const q=`[out:json][timeout:25];rel["boundary"="administrative"]["admin_level"="4"]["name"="${f.d.value}"];map_to_area->.d;rel(area.d)["admin_level"="6"]["name"="${f.m.value}"];map_to_area->.m;nwr(area.m)["place"~"^(neighbourhood|quarter|suburb)$"]["name"];out tags;`;
+try{const r=await fetch('https://overpass-api.de/api/interpreter',{method:'POST',body:new URLSearchParams({data:q}),signal:AbortSignal.timeout(30000)});v=[...new Set((await r.json()).elements.map(e=>e.tags.name))].sort((a,b)=>a.localeCompare(b,'es'))}catch(e){}
+if(id!=n)return;fill(f.b,v.length?'Barrio':'No encontramos la lista',v);otro();ver()};
 })();
 </script></body></html>
