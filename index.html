@@ -72,6 +72,17 @@ h1{font-size:clamp(2.2rem,6vw,3.8rem)}.b{background:var(--y);color:#10300F}
 .cats div{color:var(--tx);border:1px solid #1DB95433}.steps div:before{color:#1DB954}
 .redes a{width:48px;height:48px;line-height:48px;border-radius:50%;background:#1DB954;color:#fff;text-align:center;font-size:26px;vertical-align:middle}nav .redes a{width:38px;height:38px;line-height:38px;font-size:22px}
 section.w{padding:56px 20px}.fn{margin:auto}section.w:has(.fn) h2{text-align:center}.choco{background:#0B3D1F}
+.w{max-width:1200px}section.w,section.soft{padding:72px 20px}section h2,section>.w>.mu,section.w>.mu{text-align:center}.mu{margin-inline:auto}
+.tabs{justify-content:center}.shots{display:flex;flex-wrap:wrap;justify-content:center;gap:32px 18px}.shots figure{width:214px;margin:0}
+.ph{height:440px;font-size:11px}.ph .lg{font-size:1.2rem}
+.cats{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}.cats div{width:150px;text-align:center}
+.cats:has(div:nth-child(3):last-child) div{width:300px;padding:24px}
+details>summary{text-align:center}.steps{max-width:900px;margin-inline:auto}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;max-width:960px;margin:auto}.duo .intro h2{text-align:left}
+.card{background:#fff;color:#0B2A1A;border-radius:20px;padding:28px;box-shadow:0 10px 30px #0b3d1f1f}.card h3{text-align:center;margin-bottom:16px;font-size:1.4rem}.card .fn{max-width:none}.card .mu{color:#4A6355;font-size:.8rem;text-align:center}
+.faq{max-width:820px}.faq details{background:var(--soft);border:0;border-radius:14px;padding:16px 20px;margin-bottom:10px}.faq summary{text-align:left}
+@media(max-width:760px){.duo{grid-template-columns:1fr}.duo .intro{text-align:center}.duo .intro h2{text-align:center}}
+#extra:empty{display:none}.duo .intro p:last-child{text-align:left}@media(max-width:760px){.duo .intro p:last-child{text-align:center}}
 </style></head><body>
 <header class="top">
 <nav class="w"><img src="logo.jpg" alt="Logo de Cerquita Domicilios"><span class="lg">Cer<b>quita</b></span><a href="#categorias">Categorías</a><a href="#cerca">Servicios</a><a href="#pedido">Tu pedido</a><a href="#pantallas">Pantallas</a><a href="#preguntas">Preguntas</a><a href="#contacto">Contacto</a><span class="redes"><a href="https://wa.me/573217955639" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="ti ti-brand-whatsapp"></i></a></span></nav>
@@ -90,11 +101,11 @@ section.w{padding:56px 20px}.fn{margin:auto}section.w:has(.fn) h2{text-align:cen
 <div class="steps"><div>Recibido</div><div>Preparando</div><div>Listo</div><div>En camino</div><div>Entregado</div></div></div></section>
 <section id="pantallas" class="t-c w"><h2>Una app, cada quien con su vista</h2><p class="mu">Elige un perfil para recorrer sus pantallas. Los nombres y valores que aparecen son de ejemplo.</p>
 <div class="tabs" id="tabs"></div><div class="shots" id="shots"></div></section>
-<section class="t-y soft"><div class="w"><h2>¿Tienes un negocio o quieres repartir?</h2><p class="mu">Crea tu cuenta como comercio para publicar productos y recibir pedidos, o como repartidor: subes tus documentos, te aprueban y empiezas a recibir ofertas. Debes ser mayor de 18 años.</p><p style="margin-top:20px"><a class="b" href="https://wa.me/573217955639?text=Hola%2C%20quiero%20registrar%20mi%20negocio%20en%20Cerquita" target="_blank" rel="noopener">Registrar mi negocio</a> <a class="b alt" href="https://wa.me/573217955639?text=Hola%2C%20quiero%20ser%20repartidor%20de%20Cerquita" target="_blank" rel="noopener">Quiero ser repartidor</a></p></div></section>
+
 <section id="zonas" class="t-m w" hidden><h2>Zonas de cobertura</h2><p class="mu" data-d="zonas"></p></section>
 <section id="videos" class="t-g w" hidden><h2>Videos</h2><div class="shots" id="vids"></div></section>
 <section id="galeria" class="t-c w" hidden><h2>Fotos</h2><div class="shots" id="gal"></div></section>
-<section class="t-y w"><h2>Registra tu negocio</h2><form id="fn" class="fn"><input name="n" placeholder="Tu nombre" aria-label="Tu nombre" required><input name="g" placeholder="Nombre del negocio" aria-label="Nombre del negocio" required><select name="d" aria-label="Departamento" required><option value="">Departamento</option></select><select name="m" aria-label="Municipio" required><option value="">Municipio</option></select><select name="b" aria-label="Barrio" required><option value="">Barrio</option></select><input name="o" placeholder="Escribe tu barrio" aria-label="Escribe tu barrio" hidden><small id="osm" class="mu" aria-live="polite">Algunos barrios: © colaboradores de OpenStreetMap</small><button class="b">Enviar por WhatsApp</button></form></section>
+<section id="negocio" class="t-y w"><div class="duo"><div class="intro"><h2>¿Tienes un negocio o quieres repartir?</h2><p class="mu">Crea tu cuenta como comercio para publicar productos y recibir pedidos, o como repartidor: subes tus documentos, te aprueban y empiezas a recibir ofertas. Debes ser mayor de 18 años.</p><p style="margin-top:20px"><a class="b alt" href="https://wa.me/573217955639?text=Hola%2C%20quiero%20ser%20repartidor%20de%20Cerquita" target="_blank" rel="noopener">Quiero ser repartidor</a></p></div><div class="card"><h3>Registra tu negocio</h3><form id="fn" class="fn"><input name="n" placeholder="Tu nombre" aria-label="Tu nombre" required><input name="g" placeholder="Nombre del negocio" aria-label="Nombre del negocio" required><select name="d" aria-label="Departamento" required><option value="">Departamento</option></select><select name="m" aria-label="Municipio" required><option value="">Municipio</option></select><select name="b" aria-label="Barrio" required><option value="">Barrio</option></select><input name="o" placeholder="Escribe tu barrio" aria-label="Escribe tu barrio" hidden><small id="osm" class="mu" aria-live="polite">Algunos barrios: © colaboradores de OpenStreetMap</small><button class="b">Enviar por WhatsApp</button></form></div></div></section>
 <section id="preguntas" class="t-m w faq"><h2>Preguntas frecuentes</h2><details><summary>¿Cómo hago un pedido?</summary><p>Crea tu cuenta como cliente, elige un comercio, agrega productos al carrito y confirma el pedido.</p></details><details><summary>¿Cómo puedo pagar?</summary><p>En efectivo o en línea.</p></details><details><summary>¿Cómo sé dónde va mi pedido?</summary><p>La app te avisa cuando cambia el estado y puedes ver a tu repartidor en el mapa.</p></details><details><summary>¿Cómo registro mi negocio?</summary><p>Crea una cuenta como comercio, publica tus productos y empieza a recibir pedidos.</p></details><details><summary>¿Cómo puedo ser repartidor?</summary><p>Debes ser mayor de 18 años. Regístrate como repartidor, sube tu selfie y tus documentos y espera la aprobación.</p></details><details><summary>¿Cómo elimino mi cuenta?</summary><p>Sigue los pasos del enlace «Eliminar mi cuenta», al final de la página.</p></details></section>
 <section id="contacto" class="t-g soft" style="text-align:center"><div class="w"><h2>Contáctanos</h2><p>Escríbenos o llámanos al <b>321 795 5639</b>.</p><p style="margin-top:20px"><a class="b" href="https://wa.me/573217955639" target="_blank" rel="noopener">Escribir por WhatsApp</a> <a class="b alt" href="tel:+573217955639">Llamar</a></p></div></section>
 </main>
@@ -148,12 +159,12 @@ const fill=(s,t,v)=>{s.replaceChildren(new Option(t,''),...v.map(x=>new Option(x
 const otro=()=>{f.b.add(new Option('Otro barrio (escribirlo)','*'))};
 const ver=()=>{f.o.hidden=f.o.required=f.b.value!='*';if(f.o.hidden)f.o.value=''};
 fill(f.d,'Departamento',Object.keys(C).sort((a,b)=>a.localeCompare(b,'es')));
-f.d.onchange=()=>{n++;fill(f.m,'Municipio',C[f.d.value]||[]);fill(f.b,'Barrio',[]);ver()};
+f.d.onchange=()=>{n++;f.b.hidden=false;fill(f.m,'Municipio',C[f.d.value]||[]);fill(f.b,'Barrio',[]);ver()};
 f.b.onchange=ver;
-f.m.onchange=async()=>{const id=++n;fill(f.b,'Cargando barrios…',[]);ver();let v=[];
+f.m.onchange=async()=>{const id=++n;f.b.hidden=false;fill(f.b,'Cargando barrios…',[]);ver();let v=[];
 const q=`[out:json][timeout:25];rel["boundary"="administrative"]["admin_level"="4"]["name"="${f.d.value}"];map_to_area->.d;rel(area.d)["admin_level"="6"]["name"="${f.m.value}"];map_to_area->.m;nwr(area.m)["place"~"^(neighbourhood|quarter|suburb)$"]["name"];out tags;`;
 try{const r=await fetch('https://rlaxqsuxemawtiizvicq.supabase.co/rest/v1/rpc/web_barrios',{method:'POST',headers:{apikey:'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJsYXhxc3V4ZW1hd3RpaXp2aWNxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTA3NzI1MjIsImV4cCI6MjEwNjM0ODUyMn0.Ksk2OUtHzACWDOpl6FD26zmR-hnJfiPZCotQCGMpb0Y',Authorization:'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJsYXhxc3V4ZW1hd3RpaXp2aWNxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTA3NzI1MjIsImV4cCI6MjEwNjM0ODUyMn0.Ksk2OUtHzACWDOpl6FD26zmR-hnJfiPZCotQCGMpb0Y','Content-Type':'application/json'},body:JSON.stringify({p_municipio:f.m.value,p_departamento:f.d.value})});if(r.ok)v=await r.json()}catch(e){}
 if(!v.length)try{const r=await fetch('https://overpass-api.de/api/interpreter',{method:'POST',body:new URLSearchParams({data:q}),signal:AbortSignal.timeout(30000)});v=[...new Set((await r.json()).elements.map(e=>e.tags.name))].sort((a,b)=>a.localeCompare(b,'es'))}catch(e){}
-if(id!=n)return;fill(f.b,v.length?'Barrio':'No encontramos la lista',v);otro();ver()};
+if(id!=n)return;fill(f.b,'Barrio',v);otro();if(!v.length)f.b.value='*';f.b.hidden=!v.length;ver()};
 })();
 </script></body></html>
