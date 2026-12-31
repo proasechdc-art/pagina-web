@@ -3,11 +3,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Cerquita Domicilios · Tu antojo, en camino</title>
 <meta name="claude:search" content="Página de presentación de Cerquita Domicilios, una app de pedidos a domicilio. Muestra sus pantallas para clientes, comercios, repartidores y administración, además de las categorías y el seguimiento del pedido.">
-<link rel="icon" href="icon.png">
+<link rel="icon" href="logo.jpg">
+<link rel="apple-touch-icon" href="logo.jpg">
 <meta name="description" content="Cerquita Domicilios: pide a restaurantes, supermercados, farmacias y tiendas de tu barrio.">
 <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,700;0,900;1,900&display=swap" rel="stylesheet">
 <style>
-:root{--n:#0B2A3D;--g:#1DB954;--o:#F26B21;--bg:#fff;--tx:#0B2A3D;--mu:#4B6575;--soft:#EEF5F2;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{--n:#0B4D1F;--y:#FFD60A;--g:#1DB954;--o:#F26B21;--bg:#fff;--tx:#0B2A3D;--mu:#4B6575;--soft:#EEF5F2;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#071B28;--tx:#EAF3F7;--mu:#9FB3BF;--soft:#0F2A3B;color-scheme:dark}}
 :root[data-theme=dark]{--bg:#071B28;--tx:#EAF3F7;--mu:#9FB3BF;--soft:#0F2A3B;color-scheme:dark}
 *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
@@ -38,7 +39,7 @@ details{margin-top:14px}summary{cursor:pointer;font-weight:900}
 .shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:28px 20px}
 figure{max-width:280px;width:100%;margin:auto}figcaption{text-align:center;font-weight:900;margin-top:10px}
 .ph{height:520px;border:8px solid #16232D;border-radius:36px;background:#fff;color:#0B2A3D;font-size:12.5px;line-height:1.35;display:flex;flex-direction:column;overflow:hidden}
-.sc{flex:1;padding:18px 12px;overflow:hidden}.dk{background:var(--n);color:#fff;text-align:center;padding-top:60px}
+.sc{flex:1;padding:18px 12px;overflow:hidden}.dk{background:#0B2A3D;color:#fff;text-align:center;padding-top:60px}
 .h{font-size:19px;font-weight:900;margin-bottom:8px}
 .c{background:#F1F4F6;border-radius:12px;padding:9px 11px;margin-bottom:8px;display:flex;justify-content:space-between;gap:8px;align-items:center}
 .c small{display:block;color:#566A76}.c em{font-style:normal;font-weight:900;color:#147A39;white-space:nowrap}
@@ -47,17 +48,27 @@ figure{max-width:280px;width:100%;margin:auto}figcaption{text-align:center;font-
 .gr{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;text-align:center;font-size:9px;margin-bottom:10px}.gr i{display:block;font-size:24px;font-style:normal}
 .map{height:150px;border-radius:12px;margin-bottom:8px;background:repeating-linear-gradient(0deg,#fff 0 4px,transparent 4px 38px),repeating-linear-gradient(90deg,#fff 0 4px,transparent 4px 52px),#D9E8DF;display:flex;align-items:center;justify-content:space-around;font-size:26px}
 .bar{display:flex;border-top:1px solid #E5E9EC;padding:8px 0;font-size:9.5px;text-align:center;color:#5F717C}.bar span{flex:1}.bar .on{color:#147A39;font-weight:900}
-footer{background:var(--n);color:#fff;padding:40px 0}footer a{margin-right:18px;display:inline-block}
+footer{text-align:center;background:#000;color:#fff;padding:40px 0}footer a{margin-right:18px;display:inline-block}
 @media(max-width:760px){.hero{grid-template-columns:1fr}.hero>img{max-width:220px}.steps{grid-template-columns:1fr}}
+.lg b,h1 span{color:var(--y)}nav img{width:56px;border-radius:50%}
+.banner{display:block;width:100%;max-width:1600px;margin:14px auto 0}
+.hero{display:block;text-align:center;padding-top:36px;padding-bottom:48px}.hero p{margin:14px auto 24px}
+h1{font-size:clamp(2.2rem,6vw,3.8rem)}.b{background:var(--y);color:#10300F}
+.choco{background:#1F6B22;color:#fff}.choco .w{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.choco img{width:100%;max-width:420px;border-radius:18px;margin:auto}.choco h2{color:var(--y)}.choco ul{list-style:none;font-size:1.3rem;font-weight:700;line-height:2.2}
+.fl{width:220px;max-width:70%}
+@media(max-width:760px){.choco .w{grid-template-columns:1fr}}
 </style></head><body>
 <header class="top">
-<nav class="w"><img src="icon.png" alt="Ícono de Cerquita"><span class="lg">Cer<b>quita</b></span><a href="#categorias">Categorías</a><a href="#pedido">Tu pedido</a><a href="#pantallas">Pantallas</a></nav>
-<div class="w hero"><div><h1>Tu antojo,<br><span>en camino</span></h1>
-<p>Domicilios de restaurantes, supermercados, farmacias y tiendas de tu barrio. Pide, paga y sigue a tu repartidor en el mapa.</p>
+<nav class="w"><img src="logo.jpg" alt="Logo de Cerquita Domicilios"><span class="lg">Cer<b>quita</b></span><a href="#categorias">Categorías</a><a href="#choco">Chocó</a><a href="#pedido">Tu pedido</a><a href="#pantallas">Pantallas</a></nav>
+<img class="banner" src="banner.jpg" alt="Repartidor de Cerquita Domicilios en moto junto a mercado y paquetes">
+<div class="w hero"><h1>Tu antojo, <span>en camino</span></h1>
+<p>Domicilios de restaurantes, supermercados, farmacias y tiendas en el Chocó. Pide, paga y sigue a tu repartidor en el mapa.</p>
 <a class="b" href="#pantallas">Ver la app por dentro</a></div>
-<img src="icon.png" alt="Marcador verde de Cerquita"></div>
 </header>
 <main>
+<section id="choco" class="choco"><div class="w"><img src="afiche.jpg" alt="Afiche: Cerquita en todo el Chocó, disponible en Google Play" loading="lazy">
+<div><h2>¡En todo el Chocó!</h2><ul><li>📦 Envía y recibe paquetes</li><li>🍴 Pide comida</li><li>🛒 Compra en tus tiendas favoritas</li></ul></div></div></section>
 <section id="categorias" class="w"><h2>Lo que necesitas, cerca</h2><p class="mu">Comercios de tu zona organizados por categoría.</p>
 <div class="cats" id="c1"></div><details><summary>Ver más categorías</summary><div class="cats" id="c2"></div></details></section>
 <section id="pedido" class="soft"><div class="w"><h2>Sigue tu pedido paso a paso</h2><p class="mu">Recibes un aviso cada vez que cambia el estado. Pagas en efectivo o en línea, y al final calificas el comercio.</p>
@@ -66,7 +77,7 @@ footer{background:var(--n);color:#fff;padding:40px 0}footer a{margin-right:18px;
 <div class="tabs" id="tabs"></div><div class="shots" id="shots"></div></section>
 <section class="soft"><div class="w"><h2>¿Tienes un negocio o quieres repartir?</h2><p class="mu">Crea tu cuenta como comercio para publicar productos y recibir pedidos, o como repartidor: subes tus documentos, te aprueban y empiezas a recibir ofertas. Debes ser mayor de 18 años.</p></div></section>
 </main>
-<footer><div class="w"><p class="lg">Cerquita Domicilios</p><p>Rápido, seguro y cerca de ti.</p>
+<footer><div class="w"><img class="fl" src="logo-negro.jpg" alt="Cerquita Domicilios"><p>Rápido, seguro y cerca de ti.</p>
 <p><a href="https://proasechdc-art.github.io/cerquita-web/terminos.html" target="_blank" rel="noopener">Términos y condiciones</a><a href="https://proasechdc-art.github.io/cerquita-web/privacidad.html" target="_blank" rel="noopener">Política de privacidad</a><a href="https://proasechdc-art.github.io/cerquita-web/eliminar-cuenta.html" target="_blank" rel="noopener">Eliminar mi cuenta</a></p></div></footer>
 <script>
 const $=id=>document.getElementById(id);
