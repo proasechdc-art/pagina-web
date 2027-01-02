@@ -89,18 +89,24 @@ details>summary{text-align:center}.steps{max-width:900px;margin-inline:auto}
 #busca{display:block;width:100%;max-width:420px;margin:20px auto;padding:12px 16px;font:inherit;border-radius:30px;border:1px solid #9BB}
 #deptos{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px;align-items:start}#deptos details{background:var(--soft);border-radius:12px;padding:12px 16px;margin:0}#deptos summary{text-align:left}#deptos ul{list-style:none;margin-top:8px;max-height:280px;overflow:auto}
 #deptos[hidden]{display:none}
+.llega{max-width:420px;margin:28px auto 0;font-weight:900}.llega input{display:block;width:100%;margin-top:8px;padding:13px 18px;border-radius:30px;border:0;font:inherit}.llega p{font-weight:700;min-height:1.6em;margin:8px 0 0}
+.tiendas{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-top:24px}.tiendas div{width:210px;background:var(--soft);border-radius:16px;overflow:hidden;text-align:center;padding-bottom:12px}.tiendas img,.tiendas i{display:block;width:100%;height:130px;object-fit:cover;font:normal 56px/130px sans-serif;margin-bottom:10px}
+.qr{width:190px;border-radius:12px;margin-top:20px}#costos[hidden],#comercios[hidden]{display:none}
+nav{gap:12px!important}nav a:not(.b){font-size:14.5px}
 </style></head><body>
 <header class="top">
 <nav class="w"><img src="logo.jpg" alt="Logo de Cerquita Domicilios"><span class="lg">Cer<b>quita</b></span><a href="#categorias">Categorías</a><a href="#cerca">Servicios</a><a href="#pedido">Tu pedido</a><a href="#pantallas">Pantallas</a><a href="negocios.html">Negocios</a><a href="repartidores.html">Repartidores</a><a href="#cobertura">Cobertura</a><a href="#preguntas">Preguntas</a><a href="#contacto">Contacto</a><span class="redes"><a href="https://wa.me/573217955639" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="ti ti-brand-whatsapp"></i></a></span></nav>
 <img class="banner" src="banner.jpg" alt="Repartidor de Cerquita Domicilios en moto junto a mercado y paquetes">
 <div class="w hero"><h1>Tu antojo, <span>en camino</span></h1>
 <p>Domicilios de restaurantes, supermercados, farmacias y tiendas en toda Colombia. Pide, paga y sigue a tu repartidor en el mapa.</p>
-<a class="b" href="https://play.google.com/store/apps/details?id=com.proasech.cerquita" target="_blank" rel="noopener">Descargar en Google Play</a> <a class="b alt" href="#pantallas">Ver la app por dentro</a></div>
+<a class="b" href="https://play.google.com/store/apps/details?id=com.proasech.cerquita" target="_blank" rel="noopener">Descargar en Google Play</a> <a class="b alt" href="#pantallas">Ver la app por dentro</a><div class="llega"><label for="mun">¿Llegamos a tu municipio?</label><input id="mun" list="muns" placeholder="Escribe tu municipio" autocomplete="off"><datalist id="muns"></datalist><p id="res" aria-live="polite"></p></div></div>
 </header>
 <main>
 <section id="cerca" class="choco"><div class="w"><a href="https://play.google.com/store/apps/details?id=com.proasech.cerquita" target="_blank" rel="noopener"><img src="afiche.jpg" alt="Afiche: Repartidor de Cerquita Domicilios, disponible en Google Play" loading="lazy"></a>
 <div><h2>¡En toda Colombia!</h2><ul><li>📦 Envía y recibe paquetes</li><li>🍴 Pide comida</li><li>🛒 Compra en tus tiendas favoritas</li></ul></div></div></section>
 <section class="t-y w"><h2>Cómo funciona</h2><div class="cats"><div><i>📲</i>1. Descarga la app y crea tu cuenta</div><div><i>🛒</i>2. Elige un comercio y pide</div><div><i>🛵</i>3. Recibe tu pedido y califica</div></div></section>
+<section id="comercios" class="t-m w" hidden><h2>Comercios en Cerquita</h2><p class="mu">Negocios registrados en municipios con servicio.</p><div class="tiendas" id="tiendas"></div></section>
+<section id="costos" class="t-y w" hidden><h2>Cuánto cuesta</h2><div class="info" id="costo"></div></section>
 <section id="categorias" class="t-m w"><h2>Lo que necesitas, cerca</h2><p class="mu">Comercios de tu zona organizados por categoría.</p>
 <div class="cats" id="c1"></div><details><summary>Ver más categorías</summary><div class="cats" id="c2"></div></details></section>
 <section id="pedido" class="t-g soft"><div class="w"><h2>Sigue tu pedido paso a paso</h2><p class="mu">Recibes un aviso cada vez que cambia el estado. Pagas en efectivo o en línea, y al final calificas el comercio.</p>
@@ -114,6 +120,7 @@ details>summary{text-align:center}.steps{max-width:900px;margin-inline:auto}
 <section id="negocio" class="t-y w"><div class="duo"><div class="intro"><h2>¿Tienes un negocio o quieres repartir?</h2><p class="mu">Crea tu cuenta como comercio para publicar productos y recibir pedidos, o como repartidor: subes tus documentos, te aprueban y empiezas a recibir ofertas. Debes ser mayor de 18 años.</p><p style="margin-top:20px"><a class="b alt" href="https://wa.me/573217955639?text=Hola%2C%20quiero%20ser%20repartidor%20de%20Cerquita" target="_blank" rel="noopener">Quiero ser repartidor</a></p></div><div class="card"><h3>Registra tu negocio</h3><form id="fn" class="fn"><input name="n" placeholder="Tu nombre" aria-label="Tu nombre" required><input name="g" placeholder="Nombre del negocio" aria-label="Nombre del negocio" required><select name="d" aria-label="Departamento" required><option value="">Departamento</option></select><select name="m" aria-label="Municipio" required><option value="">Municipio</option></select><select name="b" aria-label="Barrio" required><option value="">Barrio</option></select><input name="o" placeholder="Escribe tu barrio" aria-label="Escribe tu barrio" hidden><small id="osm" class="mu" aria-live="polite">Algunos barrios: © colaboradores de OpenStreetMap</small><button class="b">Enviar por WhatsApp</button></form></div></div></section>
 <section id="seguridad" class="t-g w"><h2>Pide con confianza</h2><div class="info"><div><i>🪪</i><b>Repartidores revisados</b><br>Envían su identificación, fotos y documentos, y Cerquita los aprueba antes de recibir pedidos.</div><div><i>📍</i><b>Seguimiento en el mapa</b><br>Ves el estado del pedido y la ubicación de tu repartidor.</div><div><i>💳</i><b>Pago claro</b><br>El total se muestra antes de confirmar. Efectivo, o en línea con Wompi (tarjeta, PSE, Nequi).</div><div><i>🛟</i><b>Reclamos</b><br>Tienes 24 horas desde la entrega para reportar un problema.</div></div></section>
 <section id="cobertura" class="t-y w"><h2>Nuestra cobertura en Colombia</h2><p class="mu"><span class="pt on"></span>Con servicio &nbsp; <span class="pt"></span>Aún sin servicio</p><p class="mu" id="cob" aria-live="polite"></p><input id="busca" type="search" placeholder="Busca tu municipio" aria-label="Busca tu municipio"><div id="deptos"></div></section>
+<section class="t-m w" style="text-align:center"><h2>Descárgala en tu celular</h2><p class="mu">Escanea el código con la cámara.</p><img class="qr" src="qr.png" alt="Código QR para descargar Cerquita en Google Play"></section>
 <section id="preguntas" class="t-m w faq"><h2>Preguntas frecuentes</h2><details><summary>¿Cómo hago un pedido?</summary><p>Crea tu cuenta como cliente, elige un comercio, agrega productos al carrito y confirma el pedido.</p></details><details><summary>¿Cómo puedo pagar?</summary><p>En efectivo o en línea.</p></details><details><summary>¿Cómo sé dónde va mi pedido?</summary><p>La app te avisa cuando cambia el estado y puedes ver a tu repartidor en el mapa.</p></details><details><summary>¿Cómo registro mi negocio?</summary><p>Crea una cuenta como comercio, publica tus productos y empieza a recibir pedidos.</p></details><details><summary>¿Cómo puedo ser repartidor?</summary><p>Debes ser mayor de 18 años. Regístrate como repartidor, sube tu selfie y tus documentos y espera la aprobación.</p></details><details><summary>¿Cómo elimino mi cuenta?</summary><p>Sigue los pasos del enlace «Eliminar mi cuenta», al final de la página.</p></details></section>
 <section id="contacto" class="t-g soft" style="text-align:center"><div class="w"><h2>Contáctanos</h2><p>Escríbenos o llámanos al <b>321 795 5639</b>.</p><p style="margin-top:20px"><a class="b" href="https://wa.me/573217955639" target="_blank" rel="noopener">Escribir por WhatsApp</a> <a class="b alt" href="tel:+573217955639">Llamar</a></p></div></section>
 </main>
@@ -189,5 +196,31 @@ ms.sort((a,c)=>activo(c,d)-activo(a,d)||a.localeCompare(c,'es')).forEach(m=>{con
 dt.open=b.length>2;dt.append(s,ul);box.append(dt)})};
 q.oninput=pinta;pinta();
 if(!ok){cob.textContent='No pudimos consultar el estado del servicio. Intenta más tarde.';box.hidden=q.hidden=true}
+})();
+</script><script>
+(async()=>{
+const C=window.COLOMBIA||{},SB='https://rlaxqsuxemawtiizvicq.supabase.co',KEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJsYXhxc3V4ZW1hd3RpaXp2aWNxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTA3NzI1MjIsImV4cCI6MjEwNjM0ODUyMn0.Ksk2OUtHzACWDOpl6FD26zmR-hnJfiPZCotQCGMpb0Y',norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim().replace('cartagena de indias','cartagena');
+const rpc=async f=>{const r=await fetch(SB+'/rest/v1/rpc/'+f,{method:'POST',headers:{apikey:KEY,Authorization:'Bearer '+KEY}});if(!r.ok)throw 0;return r.json()};
+const el=(t,x)=>{const e=document.createElement(t);if(x)e.textContent=x;return e};
+const lista=Object.entries(C).flatMap(([d,ms])=>ms.map(m=>[m+', '+d,m,d]));
+document.getElementById('muns').append(...lista.map(x=>new Option(x[0])));
+let on=null,P={comercios:[]};
+try{on=new Set((await rpc('web_cobertura')).map(x=>norm(x.municipio)+'|'+norm(x.departamento)))}catch(e){}
+try{P=await rpc('web_portada')}catch(e){}
+const iconos={restaurantes:'🍴',supermercados:'🛒',farmacias:'💊',mascotas:'🐾',belleza:'💄',panaderias:'🍞'};
+const pinta=ls=>{const box=document.getElementById('tiendas');box.replaceChildren(...ls.map(s=>{const c=el('div');let f;if(s.foto&&s.foto.startsWith(SB+'/storage/')){f=el('img');f.src=s.foto;f.alt='';f.loading='lazy'}else f=el('i',iconos[s.categoria]||'🏪');c.append(f,el('b',s.nombre),el('br'),el('small',s.municipio));return c}));document.getElementById('comercios').hidden=!ls.length};
+pinta(P.comercios);
+const q=document.getElementById('mun'),res=document.getElementById('res');
+q.oninput=()=>{const v=norm(q.value),hit=lista.find(x=>norm(x[0])===v)||(lista.filter(x=>norm(x[1])===v).length==1&&lista.find(x=>norm(x[1])===v));
+if(!hit){res.textContent='';pinta(P.comercios);return}
+if(!on){res.textContent='No pudimos consultar el servicio. Intenta más tarde.';return}
+const k=norm(hit[1])+'|'+norm(hit[2]),si=on.has(k)||(norm(hit[1]).startsWith('bogota')&&[...on].some(x=>x.startsWith('bogota')));
+const ls=P.comercios.filter(s=>norm(s.municipio)+'|'+norm(s.departamento)===k);
+res.textContent=!si?'🔴 Aún no llegamos a '+hit[1]+'.':ls.length?'🟢 Sí llegamos a '+hit[1]+'. Comercios registrados: '+ls.length+'.':'🟢 El servicio está activado en '+hit[1]+', pero aún no hay comercios registrados.';
+pinta(ls)};
+const t=P.tarifas;if(t){const p=n=>'$'+Number(n).toLocaleString('es-CO');
+const card=(i,a,b)=>{const c=el('div');c.append(el('i',i),el('b',a),el('br'),el('span',b));return c};
+document.getElementById('costo').append(card('🛵','Domicilio en Chocó','Desde '+p(t.choco)),card('🗺️','Domicilio en otras regiones','Desde '+p(t.resto)),card('📏','Distancia','Incluye '+t.km+' km; cada km adicional suma '+p(t.porkm)+'.'),card('🌙','Recargos','Puede subir en la noche, horas pico, domingos, festivos o lluvia. Ves el total antes de confirmar.'),card('✅','Cargo de servicio',Number(P.servicio)?p(P.servicio)+' por pedido':'Hoy no cobramos cargo de servicio.'));
+document.getElementById('costos').hidden=false}
 })();
 </script></body></html>
